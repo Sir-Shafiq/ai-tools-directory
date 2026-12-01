@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-tools-directory-8h0g.netlify.app/sitemap.xml
