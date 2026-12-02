@@ -59,6 +59,18 @@ const TOOLS = [
   { name: "Duolingo", desc: "Learn languages free with AI-powered practice.", url: "https://www.duolingo.com", category: "Learning", icon: "🦉", badge: "Free" },
   { name: "Fast.ai", desc: "Free practical deep learning courses for everyone.", url: "https://www.fast.ai", category: "Learning", icon: "🚀", badge: "Free" },
   { name: "PromptBase", desc: "Buy & sell AI prompts for better AI results.", url: "https://promptbase.com", category: "Learning", icon: "💡", badge: "Freemium" },
+
+  // ===== ADDED: BATCH 2 (10 new tools) =====
+  { name: "Perplexity", desc: "AI search engine that answers with cited sources.", url: "https://www.perplexity.ai", category: "Learning", icon: "🔎", badge: "Freemium" },
+  { name: "NotebookLM", desc: "Google's AI research assistant that studies your documents.", url: "https://notebooklm.google.com", category: "Learning", icon: "📓", badge: "Free" },
+  { name: "Gamma", desc: "Generate beautiful presentations and docs with AI in seconds.", url: "https://gamma.app", category: "Productivity", icon: "📊", badge: "Freemium" },
+  { name: "Midjourney", desc: "Stunning artistic AI image generation — industry favorite.", url: "https://www.midjourney.com", category: "Image", icon: "🎨", badge: "Paid" },
+  { name: "Ideogram", desc: "AI images with perfect text rendering — great for logos.", url: "https://ideogram.ai", category: "Image", icon: "🅰️", badge: "Freemium" },
+  { name: "Pika", desc: "Turn text and images into short AI videos easily.", url: "https://pika.art", category: "Video", icon: "🎬", badge: "Freemium" },
+  { name: "Luma Dream Machine", desc: "Cinematic AI video generation from text prompts.", url: "https://lumalabs.ai/dream-machine", category: "Video", icon: "🌈", badge: "Freemium" },
+  { name: "Bolt.new", desc: "Build and deploy full web apps from a text prompt in browser.", url: "https://bolt.new", category: "Coding", icon: "⚡", badge: "Freemium" },
+  { name: "Framer", desc: "Design and publish AI-powered websites without code.", url: "https://www.framer.com", category: "Coding", icon: "🌀", badge: "Freemium" },
+  { name: "Udio", desc: "Create professional AI music tracks from text prompts.", url: "https://www.udio.com", category: "Audio", icon: "🎹", badge: "Freemium" },
 ];
 
 /* =========================================================
